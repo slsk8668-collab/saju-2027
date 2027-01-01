@@ -730,6 +730,10 @@ a.cta:link,a.cta:visited{color:#1B1730}
 .pdf-link-note b{color:var(--gold-2)}
 #affLink{margin-top:2px;box-shadow:0 12px 30px rgba(227,192,124,.36),inset 0 1px 0 rgba(255,255,255,.5)}
 @media (prefers-reduced-motion:reduce){.lock-stage,.ltile{transition:none}}
+/* 한글 줄바꿈 다듬기 — 단어 중간에서 끊기지 않게 (모바일 390px 검수 반영) */
+.hero h1,.hero p.hero-sub,.locked-head p,.lock-hint,.lock-veil strong,.lock-veil .veil-sub,.pdf-title,.pdf-lead,.pdf-link-note,.ltile-desc{word-break:keep-all}
+.pdf-specs li span{word-break:keep-all;overflow-wrap:anywhere}
+.cta{text-wrap:balance}
 </style>
 </head>
 <body>
