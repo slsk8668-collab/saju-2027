@@ -3,7 +3,8 @@
 생년월일만 넣으면 2027 정미년(丁未年) 12달 기운을 계산해 **팩폭 영수증 한 장**으로 보여 주는 무료 랜딩 페이지입니다.
 
 - 공개 주소: https://slsk8668-collab.github.io/saju-2027/
-- 구성: 정적 HTML 1개(`index.html`, 인라인 CSS/JS, 외부 서버·추적 없음)
+- 구성: 정적 HTML 1개(`index.html`, 인라인 CSS/JS, 외부 서버·추적 없음) + 히어로 이미지 `assets/hero-najeon.jpg`(나전칠기·금박 정미년 양, 960×1333 JPEG 약 194KB)
+- SNS 링크 미리보기: `og:image` / `twitter:image` → `https://slsk8668-collab.github.io/saju-2027/assets/hero-najeon.jpg`
 - 무료 공개: 가장 강한 달·가장 조심할 달 등 약 30% (팩폭 영수증 · 12달 그래프 · 대표 2달 해설 · 원국·용신 1줄)
 - 입력한 생년월일과 최근 조회 기록은 서버로 전송되지 않고 이용자의 브라우저(`localStorage`)에만 저장됩니다.
 - 제휴 안내: 공정거래위원회 추천·보증 심사지침에 따라 제휴 링크를 통한 결제 시 소정의 수수료를 받는다는 문구를 페이지에 표시합니다.
