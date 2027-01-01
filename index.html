@@ -893,7 +893,7 @@ a.cta:link,a.cta:visited{color:#1B1730}
     <label class="share-lbl" for="shareText">공유 문구 <span class="share-tip">— 길게 눌러 전체 복사</span></label>
     <textarea class="share-text" id="shareText" readonly rows="7"></textarea>
     <button type="button" class="cta cta-sub" id="shareCopy">📋 공유 문구 전체 선택하기</button>
-    <p class="locked-note">이미지 저장을 누르면 이 기기의 공유 시트로 열려요. 인스타 스토리에 올리고 <b>@saju.pickpick</b> 태그!</p>
+    <p class="locked-note">이미지 저장을 누르면 이 기기의 공유 시트로 열려요. 인스타 스토리에 올리고 <b>@saju.pic</b> 태그!</p>
   </div>
 </div>
 
@@ -2468,9 +2468,9 @@ const MONETIZATION_CONFIG = {
         '<div class="rcp-nick"><div class="rcp-k">2027 정미년 총평 별명</div><div class="rcp-nickname">' + r.nickname + '</div><span class="rcp-stamp" aria-hidden="true">팩폭</span></div>' +
         '<div class="rcp-dash"></div>' +
         '<div class="rcp-barcode" aria-hidden="true">' + receiptBarcode(no + E.hanja(p.day)) + '</div>' +
-        '<div class="rcp-foot">@saju.pickpick · 생일 넣으면 2027 팩폭 영수증 · 오락·참고용</div>' +
+        '<div class="rcp-foot">@saju.pic · 생일 넣으면 2027 팩폭 영수증 · 오락·참고용</div>' +
       '</div>' +
-      '<p class="rcp-hint">📸 위 <b>공유하기</b> 버튼으로 영수증 이미지를 저장해 스토리에 올리고 <b>@saju.pickpick</b> 태그!</p>';
+      '<p class="rcp-hint">📸 위 <b>공유하기</b> 버튼으로 영수증 이미지를 저장해 스토리에 올리고 <b>@saju.pic</b> 태그!</p>';
   }
 
   /* ---------- 정통 만세력 핵심 근거: 사주 원국 4기둥 + 용신 1줄 ---------- */
@@ -2648,7 +2648,7 @@ const MONETIZATION_CONFIG = {
       '⚠️ 2027 조심할 포인트: ' + r.caution,
       '🏷️ 2027 총평 별명: ' + r.nickname,
       '📅 2027 가장 강한 달 ' + bw.best.label + '(' + bw.best.hanja + ') / 조심할 달 ' + bw.worst.label + '(' + bw.worst.hanja + ')',
-      '내 2027 신년운세 팩폭 영수증 30초 만에 뽑기 → 인스타 @saju.pickpick',
+      '내 2027 신년운세 팩폭 영수증 30초 만에 뽑기 → 인스타 @saju.pic',
       '#영수증도사 #2027신년운세 #정미년 #사주팩폭'
     ].join('\n');
   }
@@ -2751,7 +2751,7 @@ const MONETIZATION_CONFIG = {
       if (bx > CX + bwid - 6) break;
     }
     yy = bTop + 44 + 14;
-    addText('@saju.pickpick · 영수증도사', 22, 700, '#5E584C', { center: true });
+    addText('@saju.pic · 영수증도사', 22, 700, '#5E584C', { center: true });
     var cardH = yy + PAD;
 
     /* --- draw --- */
@@ -2823,7 +2823,7 @@ const MONETIZATION_CONFIG = {
     }
     ctx.fillStyle = '#9C9AB6';
     ctx.font = '600 24px ' + SANS;
-    ctx.fillText('@saju.pickpick · 영수증도사 · 오락·참고용', W / 2, H - 46);
+    ctx.fillText('@saju.pic · 영수증도사 · 오락·참고용', W / 2, H - 46);
 
     try { return cv.toDataURL('image/png'); } catch (e) { return ''; }
   }
