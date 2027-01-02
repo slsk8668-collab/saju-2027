@@ -734,6 +734,44 @@ a.cta:link,a.cta:visited{color:#1B1730}
 .hero h1,.hero p.hero-sub,.locked-head p,.lock-hint,.lock-veil strong,.lock-veil .veil-sub,.pdf-title,.pdf-lead,.pdf-link-note,.ltile-desc{word-break:keep-all}
 .pdf-specs li span{word-break:keep-all;overflow-wrap:anywhere}
 .cta{text-wrap:balance;word-break:keep-all}
+
+/* ============================================================
+   2027-01-02 업그레이드 — 삼재 판정 · 극복/대비 설계 + 투명한 제휴 결제 안내
+   ============================================================ */
+.hchip-link{text-decoration:none;color:var(--gold-2);border-color:rgba(240,213,150,.55);background:rgba(227,192,124,.14);font-weight:700}
+.hchip-link:active{transform:scale(.97)}
+.sj-quick,.sj-card{scroll-margin-top:74px}
+.sj-picks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:4px 0 0}
+.sj-pick{min-height:44px;display:flex;align-items:center;justify-content:center;gap:4px;padding:0 4px;border-radius:12px;border:1px solid var(--line-soft);background:rgba(243,236,221,.05);color:var(--text);font-family:var(--sans);font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap;transition:border-color .2s,background .2s;min-width:0}
+.sj-pick .sj-em{font-size:15px;line-height:1}
+.sj-pick.on{border-color:var(--gold);background:rgba(227,192,124,.18);color:#FFF6E2;box-shadow:0 0 0 1px rgba(240,213,150,.5)}
+.sj-pick:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.sj-pick:active{transform:scale(.97)}
+.sj-out{margin-top:14px;padding-top:14px;border-top:1px dashed var(--line-soft)}
+.sj-top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:0 0 8px}
+.sj-badge{display:inline-flex;align-items:center;font-size:11.5px;font-weight:800;letter-spacing:.01em;border-radius:999px;padding:4px 11px;border:1px solid;white-space:nowrap;line-height:1.5}
+.sj-badge.nal{background:rgba(227,192,124,.18);border-color:rgba(240,213,150,.6);color:#F7E3B4}
+.sj-badge.pre{background:rgba(165,148,249,.2);border-color:rgba(165,148,249,.55);color:#DCD5FF}
+.sj-badge.none{background:rgba(123,211,162,.14);border-color:rgba(123,211,162,.45);color:#A8EDC9}
+.sj-who{font-size:11.5px;color:var(--muted);font-weight:700;line-height:1.45;word-break:keep-all}
+.sj-title{margin:0 0 5px;font-family:var(--serif);font-size:17.5px;line-height:1.38;letter-spacing:-.01em;color:#FFF6E2;word-break:keep-all}
+.sj-line{margin:0 0 10px;font-size:13.5px;line-height:1.68;color:var(--text);word-break:keep-all}
+.sj-act{border-radius:14px;background:rgba(227,192,124,.1);border:1px solid rgba(240,213,150,.4);padding:10px 12px;margin:0 0 9px}
+.sj-act span{display:block;font-size:11px;font-weight:800;letter-spacing:.05em;color:var(--gold)}
+.sj-act p{margin:2px 0 0;font-size:13.5px;line-height:1.62;font-weight:700;color:#FFF6E2;word-break:keep-all}
+.sj-basis{margin:0 0 10px;font-size:11.5px;line-height:1.6;color:var(--muted);background:rgba(8,12,30,.45);border:1px solid var(--line-soft);border-radius:12px;padding:8px 10px;overflow-wrap:anywhere;word-break:keep-all}
+.sj-basis b{color:var(--gold);font-weight:800;margin-right:5px}
+.sj-lock .lock-veil strong{font-size:15.5px}
+.sj-lock .veil-chip{white-space:normal;text-align:center;line-height:1.5}
+.sj-note{margin:9px 0 0;font-size:11.5px;line-height:1.6;color:var(--dim);word-break:keep-all}
+.sj-warn{margin:0 0 10px;font-size:12px;line-height:1.58;color:#FFD9A8;background:rgba(255,170,90,.1);border:1px solid rgba(255,170,90,.34);border-radius:12px;padding:8px 10px;word-break:keep-all}
+.sj-tobirth{margin-top:12px}
+@media (min-width:640px){.sj-picks{grid-template-columns:repeat(6,minmax(0,1fr))}}
+/* 투명한 제휴 결제 안내 — CTA 버튼 바로 위 */
+.cta-assure{margin:4px 0 0;padding:8px 11px;border-radius:12px;border:1px solid rgba(240,213,150,.34);background:rgba(8,12,30,.5);font-size:12px;line-height:1.6;color:#DDD9EA;text-align:center;word-break:keep-all}
+.cta-assure b{color:var(--gold-2);font-weight:800}
+.cta-assure .ca-price{display:inline-block;white-space:nowrap;color:#F3ECDD}
+.disclosure.cta-fee{margin-top:2px;color:#BDB9D2;font-size:11.5px;word-break:keep-all}
 </style>
 </head>
 <body>
@@ -761,6 +799,7 @@ a.cta:link,a.cta:visited{color:#1B1730}
         <h1>2027년 내 인생,<br><em>꺾이는 달</em>과<br><em>재물 터지는 달</em>,<br>30초 영수증으로 확인</h1>
         <p class="hero-sub">생일만 넣으면 정통 만세력으로 <b>최강 1달·조심 1달</b> 무료 공개. 나머지 10달 흐름은 결과 화면의 잠긴 심화 리포트에서 이어져요.</p>
         <div class="hero-chips">
+          <a class="hchip hchip-link" href="#samjaeQuick">2027 삼재 판정</a>
           <span class="hchip">가입 없음</span>
           <span class="hchip">30초 완료</span>
           <span class="hchip">정통 만세력</span>
@@ -819,6 +858,14 @@ a.cta:link,a.cta:visited{color:#1B1730}
       <p class="form-note">입력한 생년월일은 서버로 전송되지 않고 이 브라우저에만 저장돼요. 음력은 한국천문연구원 음양력 데이터로 양력 생일을 계산해요.</p>
     </form>
 
+    <section class="card sj-quick" id="samjaeQuick" aria-labelledby="sjQuickTitle">
+      <h2 class="sec-title" id="sjQuickTitle"><span class="idx">삼재</span> 2027 삼재 판정 · 띠만 골라 3초 확인</h2>
+      <p class="sec-sub">생일을 넣기 전에도 내 띠만 고르면 2027 삼재 단계를 바로 보여드려요. 2027 정미년(2/4 입춘 10:46 KST~)에 새로 삼재가 시작되는 띠는 없어요.</p>
+      <div class="sj-picks" id="sjPicks" role="group" aria-label="내 띠 고르기"></div>
+      <p class="sj-note">※ 입춘(양력 2월 4일 무렵) 전 출생자는 앞 해의 띠 기준으로 봐요. 1~2월 초생이면 생일을 넣어 사주 연주로 확인하세요.</p>
+      <div class="sj-out" id="sjQuickOut" hidden></div>
+    </section>
+
     <section class="history" id="historySec" hidden aria-label="최근 본 2027 신년운세">
       <div class="sec-head">
         <h2>최근 본 2027 신년운세</h2>
@@ -835,7 +882,7 @@ a.cta:link,a.cta:visited{color:#1B1730}
       <div class="result-meta" id="resultMeta"></div>
     </div>
 
-    <div class="badge-row"><span class="badge free">무료 공개 · 약 30%</span><span class="badge-rate">팩폭 영수증 · 12달 그래프 · 대표 2달 해설 · 원국·용신 1줄</span></div>
+    <div class="badge-row"><span class="badge free">무료 공개 · 약 30%</span><span class="badge-rate">팩폭 영수증 · 12달 그래프 · 대표 2달 해설 · 삼재 판정 · 원국·용신 1줄</span></div>
 
     <section class="receipt-shell" id="receiptCard" aria-label="2027 신년운세 팩폭 영수증"></section>
 
@@ -846,6 +893,8 @@ a.cta:link,a.cta:visited{color:#1B1730}
     <section class="paper" id="miniChartCard" aria-label="사주 원국과 용신 요약"></section>
 
     <section class="card" id="monthlyCard" aria-label="2027 정미년 12개월 기운"></section>
+
+    <section class="card sj-card" id="samjaeCard" aria-label="2027 삼재 판정 · 극복/대비 설계"></section>
 
     <section class="locked" id="lockCard" aria-label="잠긴 2027 심화 구간">
       <div class="locked-head">
@@ -921,8 +970,9 @@ a.cta:link,a.cta:visited{color:#1B1730}
             <p class="pdf-price"><span class="offer-list js-offer-list">정가 29,700원</span><span aria-hidden="true">→</span><b class="js-offer-sale">영수증도사 특가 24,700원</b><span class="offer-save js-offer-save">팔로워 5,000원 할인</span></p>
             <p class="pdf-link-note">아래 버튼이 <b>5,000원 할인</b>이 적용된 영수증도사 전용 링크예요.</p>
           </div>
+          <p class="cta-assure"><b>전용 제휴 특가</b> · <span class="js-offer-partner">용사주</span> 공식 페이지에서 안전 결제 <span class="ca-price">(정가 <span class="js-offer-list-price">29,700원</span> → <span class="js-offer-price">24,700원</span>)</span></p>
           <a class="cta cta-main" id="affLink" href="https://www.yongsaju.com/go/RECEIPTDOSA" target="_blank" rel="noopener noreferrer">🔓 용사주 PDF 심층사주 보기 — 특가 24,700원</a>
-          <p class="disclosure js-disclosure">공정거래위원회 추천·보증 심사지침에 따른 경제적 이해관계 안내: 이 링크를 통해 결제하시면 판매 1건당 소정의 수수료(8,000원부터)를 받습니다.</p>
+          <p class="disclosure cta-fee js-disclosure-short">※ 제휴 링크를 통한 구매 시 소정의 수수료를 제공받을 수 있습니다.</p>
           <button type="button" class="cta cta-sub js-waitlist" id="waitlistBtn" data-theme="y2027">📩 영수증도사 자체 심화 리포트 오픈 알림 받기</button>
           <p class="locked-note">알림 신청은 이 기기 브라우저에만 임시 저장돼요 (외부 서버 전송·개인정보 수집 없음).</p>
         </div>
@@ -957,9 +1007,10 @@ a.cta:link,a.cta:visited{color:#1B1730}
       <p class="offer-price"><span class="offer-list js-offer-list">정가 29,700원</span> → <b class="js-offer-sale">영수증도사 특가 24,700원</b><span class="offer-save js-offer-save">팔로워 5,000원 할인</span></p>
     </div>
     <div class="modal-status" id="ctaStatus"></div>
+    <p class="cta-assure"><b>전용 제휴 특가</b> · <span class="js-offer-partner">용사주</span> 공식 페이지에서 안전 결제 <span class="ca-price">(정가 <span class="js-offer-list-price">29,700원</span> → <span class="js-offer-price">24,700원</span>)</span></p>
     <a class="cta cta-main" id="ctaGo" href="https://www.yongsaju.com/go/RECEIPTDOSA" target="_blank" rel="noopener noreferrer" hidden>🔓 용사주 PDF 심층사주 보기 — 특가 24,700원</a>
     <button type="button" class="cta cta-sub js-waitlist" id="ctaWaitlistBtn" data-theme="y2027">📩 영수증도사 자체 심화 리포트 오픈 알림 받기</button>
-    <p class="disclosure js-disclosure">공정거래위원회 추천·보증 심사지침에 따른 경제적 이해관계 안내: 이 링크를 통해 결제하시면 판매 1건당 소정의 수수료(8,000원부터)를 받습니다.</p>
+    <p class="disclosure cta-fee js-disclosure-short">※ 제휴 링크를 통한 구매 시 소정의 수수료를 제공받을 수 있습니다.</p>
     <button type="button" class="modal-link" data-close="ctaModal">닫기</button>
   </div>
 </div>
@@ -1855,6 +1906,7 @@ const MONETIZATION_CONFIG = {
   salePrice: "24,700원",
   discountNote: "팔로워 5,000원 할인",
   disclosureText: "공정거래위원회 추천·보증 심사지침에 따른 경제적 이해관계 안내: 이 링크를 통해 결제하시면 판매 1건당 소정의 수수료(8,000원부터)를 받습니다.",
+  shortDisclosure: "※ 제휴 링크를 통한 구매 시 소정의 수수료를 제공받을 수 있습니다.",
   waitlistKeyPrefix: "waitlist_entry_"
 };
 
@@ -2004,6 +2056,7 @@ const MONETIZATION_CONFIG = {
 
   var LOCK_THEMES = {
     y2027: { label: '2027 심화 리포트' },
+    samjae: { label: '삼재 극복·대비 설계' },
     life: { label: '평생사주' },
     love: { label: '연애운' },
     marriage: { label: '결혼운' },
@@ -2011,7 +2064,174 @@ const MONETIZATION_CONFIG = {
     wealth: { label: '재물·사업운' },
     compat: { label: '2인 궁합' }
   };
-  var LOCK_THEME_ORDER = ['y2027', 'life', 'love', 'marriage', 'reunion', 'wealth', 'compat'];
+  var LOCK_THEME_ORDER = ['y2027', 'samjae', 'life', 'love', 'marriage', 'reunion', 'wealth', 'compat'];
+
+  /* =====================================================
+     삼재 판정 (2027 정미년 · 입춘 기준) — 2027-01-02 신설
+     · 2027 정미년(2/4 입춘 10:46 KST~)에 새로 삼재가 시작되는 띠는 없음
+     · 亥卯未(돼지·토끼·양) = 2027 날삼재 (2025 들 · 2026 눌 · 2027 날)
+     · 寅午戌(호랑이·말·개) = 2028 무신년 들삼재 예고
+     · 申子辰(원숭이·쥐·용) · 巳酉丑(뱀·닭·소) = 2027 삼재 아님
+     · 삼합 무리가 병(病)·사(死)·묘(墓)에 드는 세 해가 삼재 (亥卯未→巳午未, 寅午戌→申酉戌, 申子辰→寅卯辰, 巳酉丑→亥子丑)
+     · 판정은 만세력 연주(입춘 기준) 지지 하나로만 본다. 여덟 글자 전체 해석은 잠금 70%.
+     ===================================================== */
+  var SJ_EMOJI = ['🐭', '🐮', '🐯', '🐰', '🐲', '🐍', '🐴', '🐑', '🐵', '🐔', '🐶', '🐷'];
+  var SAMJAE_GROUPS = [
+    { key: 'haemyomi', hanja: '亥卯未', ko: '돼지·토끼·양띠', branches: [11, 3, 7], stage: 'nal',
+      basis: '亥卯未(목국)가 병(病)·사(死)·묘(墓)에 드는 해가 巳·午·未년 → 2025 을사(들) · 2026 병오(눌) · 2027 정미(날)' },
+    { key: 'inosul', hanja: '寅午戌', ko: '호랑이·말·개띠', branches: [2, 6, 10], stage: 'pre',
+      basis: '寅午戌(화국)가 병·사·묘에 드는 해가 申·酉·戌년 → 2028 무신(들) · 2029 기유(눌) · 2030 경술(날)' },
+    { key: 'sinjajin', hanja: '申子辰', ko: '원숭이·쥐·용띠', branches: [8, 0, 4], stage: 'none', next: '2034 갑인 ~ 2036 병진',
+      basis: '申子辰(수국)의 삼재는 寅·卯·辰년 → 2022 임인~2024 갑진에 지나갔고, 다음은 2034 갑인~2036 병진' },
+    { key: 'sayuchuk', hanja: '巳酉丑', ko: '뱀·닭·소띠', branches: [5, 9, 1], stage: 'none', next: '2031 신해 ~ 2033 계축',
+      basis: '巳酉丑(금국)의 삼재는 亥·子·丑년 → 2019 기해~2021 신축에 지나갔고, 다음은 2031 신해~2033 계축' }
+  ];
+  var SAMJAE_STAGE = {
+    nal: {
+      badge: '2027 날삼재 · 삼재가 나가는 해', tone: 'nal',
+      title: '2027 정미년, 삼재가 나가는 마지막 해',
+      line: '2025 들삼재 · 2026 눌삼재를 지나 2027 정미년은 삼재가 나가는 해예요. 버티는 해가 아니라 묵은 것을 접고 매듭짓는 해로 쓰면 다음 9년이 가벼워요.',
+      action: '입춘(2/4) 전후로 미뤄 둔 일·관계·구독·자동결제를 한 장에 적고, 3월 안에 하나씩 매듭짓기'
+    },
+    pre: {
+      badge: '2028 들삼재 예고 · 올해는 준비하는 해', tone: 'pre',
+      title: '2027은 삼재 아님, 2028 무신년에 들삼재',
+      line: '2027 정미년은 이 띠에겐 삼재가 아니에요. 2028 무신년 입춘(2월 4일)부터 2028 들삼재 · 2029 눌삼재 · 2030 날삼재 3년이 시작돼요.',
+      action: '올해 안에 큰 계약·이사·대출·보증 조건을 문서로 정리해 두고, 2028 입춘 전에 고정 지출과 보증을 한 번 점검하기'
+    },
+    none: {
+      badge: '2027 삼재 아님 · 현재 삼재 기간 아님', tone: 'none',
+      title: '2027 정미년에는 새로 삼재가 시작되는 띠가 없어요',
+      line: '{ko}는 지금 삼재 기간이 아니에요. 다음 삼재는 {next}년이에요.',
+      action: '삼재 걱정 대신 2027년에 새로 시작할 일 딱 1개를 정해, 입춘(2/4) 이후 첫 달부터 움직이기'
+    }
+  };
+  var sjState = { branch: null };
+
+  function samjaeFor(branch) {
+    for (var i = 0; i < SAMJAE_GROUPS.length; i++) {
+      if (SAMJAE_GROUPS[i].branches.indexOf(branch) >= 0) return SAMJAE_GROUPS[i];
+    }
+    return null;
+  }
+
+  function samjaeStageText(group) {
+    var st = SAMJAE_STAGE[group.stage];
+    return {
+      badge: st.badge, tone: st.tone, title: st.title,
+      line: st.line.replace('{ko}', group.ko).replace('{next}', group.next || ''),
+      action: st.action
+    };
+  }
+
+  /* 무료 30%(단계 뱃지·한 줄 해석·핵심 행동 1개) + 잠금 70%(달별 주의 시기·상황별 대처 설계 블러 미리보기) */
+  function samjaeBlock(branch, opt) {
+    opt = opt || {};
+    var g = samjaeFor(branch);
+    if (!g) return '';
+    var s = samjaeStageText(g);
+    var animal = E.BRANCH_ANIMAL[branch];
+    var who = (opt.pillar ? '내 연주 ' + opt.pillar : '내 띠 ' + animal + '띠') + ' → ' + g.hanja + '(' + g.ko + ')';
+    var rows = '' +
+      '<div class="brow"><span>' + (opt.months ? '주의 시기 · 2027 기운이 가장 눌리는 달 3곳 — ' + escapeHTML(opt.months) : '주의 시기 · 2027년 12개월 중 삼재 기운이 겹치는 달') + '</span><span>••• 잠금</span></div>' +
+      '<div class="brow"><span>달별 대처 · 그 달에 미뤄야 할 계약과 약속</span><span>••• 잠금</span></div>' +
+      '<div class="brow"><span>재물 · 들어오는 돈보다 새는 문을 먼저 잠그는 순서</span><span>••• 잠금</span></div>' +
+      '<div class="brow"><span>관계 · 가까운 사이 마찰을 줄이는 말투 설계</span><span>••• 잠금</span></div>' +
+      '<div class="brow"><span>이직·이동 · 옮겨도 되는 달과 미뤄둘 달</span><span>••• 잠금</span></div>' +
+      '<div class="brow"><span>건강 · 무리하지 않을 시기와 회복 루틴</span><span>••• 잠금</span></div>' +
+      '<div class="brow"><span>계약·문서 · 서명 전에 확인할 조항</span><span>••• 잠금</span></div>';
+    return '' +
+      '<div class="sj-top"><span class="sj-badge ' + s.tone + '">' + s.badge + '</span><span class="sj-who">' + who + '</span></div>' +
+      '<h3 class="sj-title">' + s.title + '</h3>' +
+      '<p class="sj-line">' + s.line + '</p>' +
+      '<div class="sj-act"><span>오늘 해볼 핵심 행동 1개</span><p>' + s.action + '</p></div>' +
+      '<p class="sj-basis"><b>근거</b>' + g.basis + '</p>' +
+      '<div class="sj-lock">' +
+        '<div class="badge-row"><span class="badge lock">🔒 잠금 · 약 70%</span><span class="badge-rate">달별 주의 시기 · 상황별(재물/관계/이직) 대처 설계</span></div>' +
+        '<div class="lock-stage js-lock-stage" role="button" tabindex="0" data-theme="samjae" aria-label="삼재 달별 주의 시기와 상황별 대처 설계 미리보기 — 확인 방법 보기">' +
+          '<div class="blur-rows" aria-hidden="true">' + rows + '</div>' +
+          '<div class="lock-veil">' +
+            '<span class="veil-medal" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#F0D596" stroke-width="1.8" stroke-linecap="round"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>' +
+            '<span class="veil-chip">무료 공개는 내 단계 · 핵심 행동 1개까지</span>' +
+            '<strong>달별 주의 시기 · 상황별 대처 설계</strong>' +
+            '<span class="veil-sub">띠 1글자가 아니라 사주 여덟 글자 전체로 봐야 정확합니다. 같은 띠라도 일간·대운에 따라 삼재가 닿는 자리와 무게가 달라요.</span>' +
+            '<span class="veil-cta">내 여덟 글자로 정확히 보기 →</span>' +
+          '</div>' +
+        '</div>' +
+      '</div>' +
+      '<p class="sj-note">※ 입춘(양력 2월 4일 무렵) 전 출생자는 앞 해의 띠 기준으로 봐요. 2027 입춘은 2월 4일 10:46(KST) 무렵이에요.</p>';
+  }
+
+  function samjaeCautionText(months) {
+    var s = months.slice().sort(function (a, b) { return a.score - b.score; }).slice(0, 3)
+      .sort(function (a, b) { return a.i - b.i; });
+    return s.map(function (m) { return m.label + ' ' + m.hanja; }).join(' · ');
+  }
+
+  function renderSamjae(job) {
+    var box = $('#samjaeCard');
+    if (!box) return;
+    var chart = job.chart, inp = chart.input;
+    var br = chart.pillars.year.branch;
+    var boundary = (chart.sajuYear < inp.y)
+      ? '<p class="sj-warn">※ 태어난 날이 입춘 전(1~2월 초)이에요. 입춘 기준 사주 연주로 앞 해 띠 ' + E.BRANCH_ANIMAL[br] + '띠 기준으로 판정했어요.</p>'
+      : '';
+    box.innerHTML =
+      '<h2 class="sec-title"><span class="idx">02</span> 삼재 판정 · 극복/대비 설계</h2>' +
+      '<p class="sec-sub">2027 정미년(2/4 입춘 10:46 KST~)에 새로 삼재가 시작되는 띠는 없어요. 내 사주 연주(입춘 기준)로 판정했어요.</p>' +
+      boundary +
+      samjaeBlock(br, { pillar: E.hanja(chart.pillars.year), months: samjaeCautionText(job.months) });
+  }
+
+  function pickSamjaeBranch(br) {
+    var out = $('#sjQuickOut');
+    if (!out) return;
+    sjState.branch = br;
+    $$('#sjPicks .sj-pick').forEach(function (p) {
+      var on = parseInt(p.getAttribute('data-branch'), 10) === br;
+      p.classList.toggle('on', on);
+      p.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    out.hidden = false;
+    out.innerHTML = samjaeBlock(br, {}) +
+      '<button type="button" class="cta cta-sub sj-tobirth">🧾 생일 넣고 내 사주 여덟 글자로 정확히 보기</button>';
+  }
+
+  function initSamjae() {
+    var box = $('#sjPicks');
+    if (box) {
+      var html = '';
+      for (var b = 0; b < 12; b++) {
+        html += '<button type="button" class="sj-pick" data-branch="' + b + '" aria-pressed="false">' +
+          '<span class="sj-em" aria-hidden="true">' + SJ_EMOJI[b] + '</span>' + E.BRANCH_ANIMAL[b] + '</button>';
+      }
+      box.innerHTML = html;
+      box.addEventListener('click', function (ev) {
+        var t = ev.target;
+        if (!t || typeof t.closest !== 'function') return;
+        var p = t.closest('.sj-pick');
+        if (!p) return;
+        var br = parseInt(p.getAttribute('data-branch'), 10);
+        if (!isNaN(br)) pickSamjaeBranch(br);
+      });
+    }
+    var out = $('#sjQuickOut');
+    if (out) out.addEventListener('click', function (ev) {
+      var t = ev.target;
+      if (!t || typeof t.closest !== 'function') return;
+      if (!t.closest('.sj-tobirth')) return;
+      var form = $('#sajuForm');
+      if (form && form.scrollIntoView) { try { form.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { } }
+      setTimeout(function () { try { elYear.focus({ preventScroll: true }); } catch (e) { } }, 240);
+    });
+  }
+
+  function samjaeShareLine(branch) {
+    var g = samjaeFor(branch);
+    if (!g) return '';
+    var st = g.stage === 'nal' ? '날삼재(나가는 해)' : g.stage === 'pre' ? '삼재 아님 · 2028 들삼재 예고' : '삼재 아님';
+    return st + ' — ' + g.ko;
+  }
 
   /* =====================================================
      음력 → 양력 변환 (한국천문연구원 KARI 음양력 데이터)
@@ -2733,6 +2953,7 @@ const MONETIZATION_CONFIG = {
     renderMiniChart(job);
     renderMonthly(job);
     renderLockRows(job);
+    renderSamjae(job);
 
     var inp = chart.input, m2 = meta;
     var birthTxt = m2.cal === 'lunar'
@@ -2768,6 +2989,7 @@ const MONETIZATION_CONFIG = {
       '⚠️ 2027 조심할 포인트: ' + r.caution,
       '🏷️ 2027 총평 별명: ' + r.nickname,
       '📅 2027 가장 강한 달 ' + bw.best.label + '(' + bw.best.hanja + ') / 조심할 달 ' + bw.worst.label + '(' + bw.worst.hanja + ')',
+      '🧭 2027 삼재: ' + samjaeShareLine(p.year.branch),
       '내 2027 신년운세 팩폭 영수증 30초 만에 뽑기 → 인스타 @saju.pic',
       '#영수증도사 #2027신년운세 #정미년 #사주팩폭'
     ].join('\n');
@@ -3124,6 +3346,9 @@ const MONETIZATION_CONFIG = {
     $$('.js-offer-list').forEach(function (el) { el.textContent = '정가 ' + MC.listPrice; });
     $$('.js-offer-sale').forEach(function (el) { el.textContent = '영수증도사 특가 ' + MC.salePrice; });
     $$('.js-offer-save').forEach(function (el) { el.textContent = MC.discountNote; });
+    $$('.js-offer-list-price').forEach(function (el) { el.textContent = MC.listPrice; });
+    $$('.js-offer-price').forEach(function (el) { el.textContent = MC.salePrice; });
+    $$('.js-disclosure-short').forEach(function (el) { el.textContent = MC.shortDisclosure; });
     var a = $('#affLink');
     if (a) a.setAttribute('href', MC.affiliateUrl || '#');
     var g = $('#ctaGo');
@@ -3277,6 +3502,7 @@ const MONETIZATION_CONFIG = {
   /* ---------- 시작 (로드 시 localStorage 쓰기 0회) ---------- */
   initSelects();
   initModals();
+  initSamjae();
   applyMonetization();
   renderHistory();
   refreshEmpty();
